@@ -1,0 +1,13 @@
+# Track only the project file and docs; everything else stays local.
+*
+!.gitignore
+!README.md
+!hand_tracking.toe
+
+# Third-party MediaPipe components (MediaPipe.tox is 187 MB, over GitHub's limit)
+# toxes/
+
+# Media by other artists, used in the piece but not redistributed here
+# media/
+
+# Render outputs (TDMovieOut.*.mov), TouchDesigner autosaves (Backup/, *.N.toe), macOS files
